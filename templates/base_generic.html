@@ -7,6 +7,7 @@
     {% load plausible %}
     {% load version %}
     {% load env %}
+    {% load v2 %}
 
     {% block title %}<title>MonsterForge - Create your own Paper Minis!</title>{% endblock %}
     <meta charset="utf-8">
@@ -76,7 +77,7 @@
                 <li {% if request.path == url %} class="nav-item active"{% endif %}>
                     <a class="nav-link" href="{{ url }}">
                         <i class="fas fa-shipping-fast"></i>
-                        <p>Quick Build (BETA)</p>
+                        <p>Quick Build</p>
                     </a>
                 </li>
                 {% url 'bestiaries' as url %}
@@ -91,6 +92,12 @@
                     <a class="nav-link" href="{{ url }}">
                         <i class="fas fa-dragon"></i>
                         <p>Creatures</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="{% v2_url %}" target="_blank" rel="noopener">
+                        <i class="fas fa-fire"></i>
+                        <p>Forge V2 <span class="badge badge-warning align-self-center ml-2">New</span></p>
                     </a>
                 </li>
                 <br>

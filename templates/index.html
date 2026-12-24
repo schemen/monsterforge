@@ -2,6 +2,7 @@
 
 {% block content %}
     {% load static %}
+    {% load v2 %}
     <div class="row">
         <div class="col-md-6">
             <div class="card">
@@ -13,9 +14,10 @@
                     <small class="card-category">A free tool that allows you to print miniatures and not waste paper!</small>
                     <div class="container">
                         <div class="row mt-4 mb-3">
-                            <p>Get started immediately with the <strong>Quickbuilder</strong>, no account required! Do you need some more features, collections or maybe want to import your D&DBeyond Encounter?</p>
-                            <p>Sign up, create your collections and bestiaries. Don't worry, the account is <strong>free</strong>!</p>
-                            <a href="{% url 'quickbuild' %}" class="btn btn-secondary active btn-block" role="button" aria-pressed="true">Well take me to the Quickbuilder, please!</a>
+                            <p>The <strong>Monsterforge V2</strong> beta is here! Drop in your creature images, watch your sheets take shape and download the PDF. No account required, and your images never leave your device.</p>
+                            <a href="{% v2_url %}" class="btn btn-warning btn-fill mx-auto" style="width: 250px; max-width: 100%" target="_blank" rel="noopener">Try Monsterforge V2</a>
+                            <p class="mt-4">Prefer to use image links? The classic <strong>Quickbuilder</strong> is still here, no account required either. For bestiaries and D&amp;D Beyond encounter imports, use a free account on this site.</p>
+                            <a href="{% url 'quickbuild' %}" class="btn btn-secondary mx-auto" style="width: 250px; max-width: 100%">Use the classic Quickbuilder</a>
                         </div>
                     </div>
                 </div>
@@ -31,8 +33,9 @@
                     <div class="container">
                         <div class="row mt-4 mb-3">
                             <div class="col-sm-12">
+                                <p><strong>Monsterforge V2</strong> is in development and will eventually replace this version. You can already <a href="{% v2_url %}" target="_blank" rel="noopener">try the beta</a> and share your <a href="https://github.com/schemen/monsterforge-ng/discussions" target="_blank" rel="noopener">feedback on GitHub</a>.</p>
                                 <p>If you have questions or want to get in contact with me, head over to our subreddit at <a href="https://www.reddit.com/r/dndbox/" target="_blank">r/dndbox</a>.</p>
-                                <p><strong>Disclaimer:</strong> This website is still under development. Feel free to report bugs and errors on <a href="https://github.com/schemen/monsterforge" target="_blank">Github</a>.
+                                <p><strong>Please note:</strong> This version is being sunset and won't get new features. Bug reports are still welcome on <a href="https://github.com/schemen/monsterforge/issues" target="_blank">GitHub</a>.</p>
                             </div>
                         </div>
                     </div>

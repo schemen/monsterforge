@@ -1,5 +1,9 @@
 # Monsterforge
 
+> **Monsterforge V2 is in development** and will eventually replace this version.
+> Try the beta at [forge-ng.dice.quest](https://forge-ng.dice.quest/) and share feedback or report V2 issues at
+> [schemen/monsterforge-ng](https://github.com/schemen/monsterforge-ng).
+
 ## Features
 
 You can find an overview and how to use video on the website.

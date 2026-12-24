@@ -4,9 +4,10 @@
 {% endblock %}
 
 {% block content %}
+    {% load v2 %}
     {% if not request.user.is_authenticated %}
         <div class="alert alert-info" role="alert">
-          As unregistered user you are limited to 5 different creatures. Register for free to unlock (almost) unlimited!
+          <span class="d-block pr-5">Without an account, you are limited to 5 different creatures here. <a href="{% v2_url %}" class="alert-link" target="_blank" rel="noopener">Monsterforge V2</a> has no such limit and needs no account. It works with image files or pasted images instead of image links.</span>
           <button type="button" class="close" data-dismiss="alert" aria-label="Close">
             <span aria-hidden="true">&times;</span>
           </button>
