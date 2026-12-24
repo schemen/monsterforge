@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.12.1(2026-12-24)
+
+### Improvement
+* Point to the Monsterforge V2 beta from the sidebar, home page, Quickbuilder, login and signup
+* The Quickbuilder is no longer labelled as beta
+* Note on the home page that this version is being sunset
+
+
 ## 1.12.0(2026-10-28)
 
 ### Updates

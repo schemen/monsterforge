@@ -3,6 +3,7 @@ from django.urls import reverse
 from django.contrib.auth import get_user_model, get_user
 from django.contrib.auth.models import Group
 from paperminis.models import Bestiary, Creature, CreatureQuantity
+from paperminis.templatetags.v2 import V2_URL
 # Create your tests here.
 
 class QuickViewTests(TestCase):
@@ -30,6 +31,15 @@ class QuickViewTests(TestCase):
     def test_signup_view(self):
         response = self.client.get('/signup/')
         self.assertEqual(response.status_code, 200)
+
+
+class V2LinkTests(TestCase):
+    """Anonymous visitors are pointed to Monsterforge V2"""
+    def test_links_to_v2(self):
+        # The sidebar links to V2 on every page, so expect more than one link
+        for url, count in (('/', 3), ('/quickbuild/', 2), ('/accounts/login/', 2), ('/signup/', 2)):
+            with self.subTest(url=url):
+                self.assertContains(self.client.get(url), 'href="%s"' % V2_URL, count=count)
 
 
 class AccountTests(TestCase):
